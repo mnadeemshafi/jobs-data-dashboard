@@ -1,0 +1,1 @@
+Dashboard provides a comprehensive look into employment trends, geographic distributions, and salary metrics across the tech industry. This dashboard is built to help job seekers, recruiters, and HR professionals benchmark compensation packages globally and understand market demographics.
